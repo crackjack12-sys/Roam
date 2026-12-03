@@ -76,7 +76,7 @@
     "lng": -77.1197,
     "phone": "(301) 881-9103",
     "website": "https://www.escapequest.com",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 12:00 PM \u2013 10:00 PM",
       "Tuesday: 12:00 PM \u2013 10:00 PM",
@@ -144,7 +144,7 @@
     "lng": -77.0934,
     "phone": "(301) 652-7273",
     "website": "https://www.landmarktheatres.com/theatre/bethesda-row-cinema/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 12:00 PM \u2013 10:00 PM",
       "Tuesday: 12:00 PM \u2013 10:00 PM",
@@ -178,7 +178,7 @@
     "lng": -77.2143,
     "phone": "(301) 987-0001",
     "website": "https://www.amctheatres.com/movie-theatres/washington-dc/amc-rio-cinemas-18",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -212,7 +212,7 @@
     "lng": -77.0934,
     "phone": "(240) 644-1100",
     "website": "https://www.roundhousetheatre.org",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: Box office closed",
       "Tuesday: 12:00 PM \u2013 6:00 PM",
@@ -246,7 +246,7 @@
     "lng": -77.1147,
     "phone": "(301) 581-5100",
     "website": "https://www.strathmore.org",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: Box office closed",
       "Tuesday: 10:00 AM \u2013 6:00 PM",
@@ -382,7 +382,7 @@
     "lng": -77.0934,
     "phone": null,
     "website": "https://www.bethesdarow.com",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 10:00 AM \u2013 9:00 PM",
       "Tuesday: 10:00 AM \u2013 9:00 PM",
@@ -416,7 +416,7 @@
     "lng": -77.1197,
     "phone": null,
     "website": "https://www.pikeandrose.com",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 9:00 PM",
       "Tuesday: 11:00 AM \u2013 9:00 PM",
@@ -580,7 +580,7 @@
     "lng": -77.0444,
     "phone": "(202) 496-2020",
     "website": "https://www.omansion.com",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 5:00 PM",
       "Tuesday: 11:00 AM \u2013 5:00 PM",
@@ -614,7 +614,7 @@
     "lng": -77.1201,
     "phone": "(240) 630-3222",
     "website": "https://www.pinstripes.com/north-bethesda",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 12:00 PM \u2013 9:00 PM",
       "Tuesday: 12:00 PM \u2013 9:00 PM",
@@ -682,7 +682,7 @@
     "lng": -77.2198,
     "phone": "(240) 454-9768",
     "website": "https://www.skyzone.com/gaithersburg/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 8:00 PM",
       "Tuesday: 11:00 AM \u2013 8:00 PM",
@@ -716,7 +716,7 @@
     "lng": -77.1178,
     "phone": "(301) 348-5100",
     "website": "https://launchfamilyentertainment.com/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 8:00 PM",
       "Tuesday: 11:00 AM \u2013 8:00 PM",
@@ -784,7 +784,7 @@
     "lng": -77.1195,
     "phone": "(301) 231-2300",
     "website": "https://www.ipic.com/north-bethesda-md-pike-and-rose",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -818,7 +818,7 @@
     "lng": -77.0594,
     "phone": "(202) 342-6033",
     "website": "https://www.amctheatres.com/movie-theatres/washington-d-c/amc-georgetown-14",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -852,7 +852,7 @@
     "lng": -76.9968,
     "phone": "(202) 544-1059",
     "website": "https://www.labyrinthdc.com",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: Closed",
       "Tuesday: 11:00 AM \u2013 10:00 PM",
@@ -954,7 +954,7 @@
     "lng": -77.0627,
     "phone": null,
     "website": "https://theescapegame.com/dc/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 9:30 AM \u2013 11:30 PM",
       "Tuesday: 9:30 AM \u2013 11:30 PM",
@@ -988,7 +988,7 @@
     "lng": -77.0934,
     "phone": "(301) 656-2255",
     "website": "https://www.goodwillexcel.org",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 9:00 AM \u2013 8:00 PM",
       "Tuesday: 9:00 AM \u2013 8:00 PM",
@@ -1022,7 +1022,7 @@
     "lng": -77.0847,
     "phone": "(301) 962-0600",
     "website": "https://stores.savers.com/md/silverspring/unique-thrift-store-5108.html",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 9:00 AM \u2013 9:00 PM",
       "Tuesday: 9:00 AM \u2013 9:00 PM",
