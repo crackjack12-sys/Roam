@@ -42,7 +42,7 @@
     "lng": -77.1553,
     "phone": "(800) 376-9282",
     "website": "https://www.zavazone.com/rockville/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 10:00 AM \u2013 2:00 PM",
       "Tuesday: Closed",
@@ -110,7 +110,7 @@
     "lng": -77.2153,
     "phone": "(301) 977-9200",
     "website": "https://www.shadowlandlaser.com",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: Closed",
       "Tuesday: Closed",
@@ -178,7 +178,7 @@
     "lng": -77.2143,
     "phone": "(301) 987-0001",
     "website": "https://www.amctheatres.com/movie-theatres/washington-dc/amc-rio-cinemas-18",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -246,7 +246,7 @@
     "lng": -77.1147,
     "phone": "(301) 581-5100",
     "website": "https://www.strathmore.org",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: Box office closed",
       "Tuesday: 10:00 AM \u2013 6:00 PM",
@@ -580,7 +580,7 @@
     "lng": -77.0444,
     "phone": "(202) 496-2020",
     "website": "https://www.omansion.com",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 5:00 PM",
       "Tuesday: 11:00 AM \u2013 5:00 PM",
@@ -954,7 +954,7 @@
     "lng": -77.0627,
     "phone": null,
     "website": "https://theescapegame.com/dc/",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 9:30 AM \u2013 11:30 PM",
       "Tuesday: 9:30 AM \u2013 11:30 PM",
@@ -988,7 +988,7 @@
     "lng": -77.0934,
     "phone": "(301) 656-2255",
     "website": "https://www.goodwillexcel.org",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 9:00 AM \u2013 8:00 PM",
       "Tuesday: 9:00 AM \u2013 8:00 PM",
