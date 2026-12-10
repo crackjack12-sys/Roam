@@ -178,7 +178,7 @@
     "lng": -77.2143,
     "phone": "(301) 987-0001",
     "website": "https://www.amctheatres.com/movie-theatres/washington-dc/amc-rio-cinemas-18",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -750,7 +750,7 @@
     "lng": -77.1512,
     "phone": "(240) 283-9942",
     "website": "https://movementgyms.com/rockville/",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 6:00 AM \u2013 11:00 PM",
       "Tuesday: 6:00 AM \u2013 11:00 PM",
@@ -784,7 +784,7 @@
     "lng": -77.1195,
     "phone": "(301) 231-2300",
     "website": "https://www.ipic.com/north-bethesda-md-pike-and-rose",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -818,7 +818,7 @@
     "lng": -77.0594,
     "phone": "(202) 342-6033",
     "website": "https://www.amctheatres.com/movie-theatres/washington-d-c/amc-georgetown-14",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 11:00 AM \u2013 11:00 PM",
       "Tuesday: 11:00 AM \u2013 11:00 PM",
@@ -954,7 +954,7 @@
     "lng": -77.0627,
     "phone": null,
     "website": "https://theescapegame.com/dc/",
-    "isOpenNow": true,
+    "isOpenNow": false,
     "hoursToday": [
       "Monday: 9:30 AM \u2013 11:30 PM",
       "Tuesday: 9:30 AM \u2013 11:30 PM",
