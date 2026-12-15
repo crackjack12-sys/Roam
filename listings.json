@@ -750,7 +750,7 @@
     "lng": -77.1512,
     "phone": "(240) 283-9942",
     "website": "https://movementgyms.com/rockville/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 6:00 AM \u2013 11:00 PM",
       "Tuesday: 6:00 AM \u2013 11:00 PM",
@@ -920,7 +920,7 @@
     "lng": -77.0353,
     "phone": "(202) 554-7660",
     "website": "https://www.playdcgolf.com/east-potomac-golf-links/",
-    "isOpenNow": false,
+    "isOpenNow": true,
     "hoursToday": [
       "Monday: 7:00 AM \u2013 9:00 PM",
       "Tuesday: 7:00 AM \u2013 9:00 PM",
